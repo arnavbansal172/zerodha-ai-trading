@@ -1,0 +1,14 @@
+build/
+bin/
+*.o
+*.a
+*.so
+*.gcda
+*.gcno
+*.gcov
+.env
+*.db*
+*.sqlite*
+*.log
+hosts.yml
+*.tmp*
